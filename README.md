@@ -20,7 +20,7 @@ definition that produced the framework shipped in that release.
 
 | Oseon | Git tag here | Verovio |
 |---|---|---|
-| 1.0 (7), published 2026-12-06 | `oseon-1.0-7` | `version-6.2.1` |
+| 1.0 (8), published 2026-12-07 | `oseon-1.0-8` | `version-6.2.1` |
 
 ## What is in here
 
@@ -47,7 +47,7 @@ Requirements: macOS with Xcode 27 or later (Swift tools 6.0, iOS 17 SDK). No oth
 ```sh
 git clone https://github.com/rnfxl92/oseon-verovio.git
 cd oseon-verovio
-git checkout oseon-1.0-7     # or the tag matching your Oseon build
+git checkout oseon-1.0-8     # or the tag matching your Oseon build
 cd Verovio
 xcodebuild build -scheme VerovioCore -destination 'generic/platform=iOS' -configuration Release \
   CODE_SIGNING_ALLOWED=NO -derivedDataPath build
